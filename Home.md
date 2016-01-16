@@ -7,4 +7,4 @@ The available status values can be modified using a configuration file without r
 
 General setup:
 
-thz403 ---<RS232>--- server(+thzcomm) ---<UDP>--- client
+thz403 ---<<RS232>>--- server(+thzcomm) ---<<UDP>>--- client
